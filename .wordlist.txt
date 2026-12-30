@@ -11,3 +11,8 @@ meshlab
 satisfactoy
 specifiying
 untriangulated
+CI
+GoatCounter
+Zensical
+ID
+GPL
