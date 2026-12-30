@@ -30,7 +30,7 @@ The requirements of these requirements.
 
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
-| R3.1 | The code is at <https://github.com/richelbilderbeek/TriangleMeshCreator> | Done | [1](https://github.com/richelbilderbeek/TriangleMeshCreator) |
+| R3.1 | The code is in [a public repository](https://github.com/richelbilderbeek/TriangleMeshCreator) | Done | [1](https://github.com/richelbilderbeek/TriangleMeshCreator) |
 | R3.2 | Written in C++ | Done | [1](https://github.com/richelbilderbeek/TriangleMeshCreator/blob/main/main.cpp) |
 | R3.3 | TriangleMeshCreator is free software, with the GPL 3.0 license | Done | [1](https://github.com/richelbilderbeek/TriangleMeshCreator/blob/main/LICENSE) |
 
